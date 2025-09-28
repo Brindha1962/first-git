@@ -11,7 +11,7 @@ public class Calculator{
         System.out.println("Enter the second number: ");
         int num2=sc.nextInt();
 
-        System.out.println("Addition:1, Subtraction:2");
+        System.out.println("Addition:1, Subtraction:2, Multiplication:3, Division:4");
 
         int operation = sc.nextInt();
 
@@ -23,6 +23,14 @@ public class Calculator{
 
             case 2:
             System.out.println("Subtraction of "+num1+"and "+num2+"= "+(num1-num2));
+            break;
+
+            case 3:
+            System.out.println("Multiplication of "+num1+"and "+num2+"= "+(num1*num2));
+            break;
+
+            case 4:
+            System.out.println("Division of "+num1+"and "+num2+"= "+(num1/num2));
             break;
 
             default :{
