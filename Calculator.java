@@ -34,7 +34,8 @@ public class Calculator{
             break;
 
             default :{
-                System.out.println("Invalid");
+                System.out.println("Invalid &");
+                System.out.println("The calculator works Successfully");
                 break;
             }
         }
